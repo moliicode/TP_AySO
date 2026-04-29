@@ -1,0 +1,176 @@
+mkdir clase4 
+ls -l
+cd clase4/
+pwd
+history
+cat > archivo1.txt
+ls -l
+cat > archivo2.txt
+ls -l
+cat archivo1.txt archivo2.txt > archivo3.txt
+cat archivo3.txt
+grep Linea4 archivo3.txt
+cd ..
+pwd
+ssh-keygen -t ed25519
+ls -la
+cd .ssh
+ls -l
+cat id_ed25519.pub 
+cd ~
+pwd
+ls -l
+cd repogit
+ls -l
+git clone git@github.com:moliicode/vmvagrant_repo.git
+ls -l 
+cd vmvagrant_repo/
+ls -l
+echo "mi primer repo"
+echo "mi primer repo" > texto1.txt
+ls -l
+cat texto1.txt 
+git status
+git add .
+git status
+git commit -m "agrego texto1.txt"
+git config --global user.email "lucastorres1454@gmail.com"
+git config --global user.name "moliicode"
+git commit 
+ls -l
+git push
+ls -l
+git status
+git commit -m "mi primer repo"
+git push 
+exit
+pwd
+ls -l
+cd clase4
+ls -l
+cat archivo3.txt
+grep linea3 archivo3.txt 
+grep -i linea3 archivo3.txt 
+grep -i 3 archivo3.txt 
+grep -i linea archivo3.txt 
+clear
+tree
+sudo apt update
+[200~sudo apt update
+sudo apt update
+sudo apt install tree
+tree
+ls -l
+cd ..
+pwd
+tree
+ls -l
+mkdir clase5
+ls -l
+cd clase5
+pwd
+ls -l
+mkdir practica
+ls -l
+cd practica
+ls -l
+touch practica1.txt
+ls -l
+cat practica1.txt
+cp practica1.txt practica2.txt
+ls -l
+rm practica1.txt
+ls -l 
+pwd
+mv practica2.txt /home/vagrant/clase5
+ls -l
+cd ..
+ls -l
+pwd
+mkdir facturas pedidos
+tree
+mkdir -p clientes/{facturas,pedidos}
+tree
+mkdir -p {clientes.proveedores}/{facturas,pedidos}
+tree
+mkdir -p {clientes,proveedores}/{facturas,pedidos}
+tree
+mkdir -p contactos/{clientes,proveedores}/{facturas,pedidos}
+tree
+mkdir -p molina_1/contactos/{clientes,proveedores}/{facturas,pedidos}
+tree
+pwd
+grep vagrant /etc/passwd
+cat /etc/shadow
+sudo cat /etc/shadow
+sudo grep vagrant /etc/shadow
+grep vagrant /etc/group
+sudo su
+cd ..
+groupadd Alumnos
+sudo groupadd Alumnos
+cat /etc/group
+sudo useradd -m -s /bin/bash -c "Alumno pepe" -G Alumnos pepe
+cat /etc/passwd
+cat /etc/group
+ls -l /home
+sudo passwd pepe
+pd
+pwd
+su - pepe
+pwd
+su pepe
+sudo usermod -aG sudo pepe
+su -pepe
+su - pepe
+clear
+ssh-keygen -t ed25519
+cat $HOME/.ssh/*.pub
+cd
+mkdir repogit
+cd repogit
+git clone git@github.com:moliicode/TP_AySO.git
+cd TP_AySO/
+pwd
+ls -l 
+cat /etc/os-release
+man grep
+grep HOME_URL /etc/os-release
+grep home_url /etc/os-release
+grep Home_url /etc/os-release
+grep <parámetro> Home_url /etc/os-release >
+datos_url.txt
+whoami
+echo “facundo=$(whoami)” > datos_usuario.tx
+echo “Usuario=$(whoami)” > datos_usuario.txt
+git add .
+git config --global user.email "fmolina2303@gmail.com"
+git config --global user.name "facundomoli"
+git commit -m "ADD: agregado 1er
+ejercicio sobre datos_usuarios.txt"
+git rm datos_usuario.tx
+git commit -m "Remove datos_usuario.txt"
+git status
+git commit -m "ADD: agregado 1er
+ejercicio sobre datos_usuarios.txt"
+git commit --amend -m "Remove datos_usuario.tx"
+git status
+git push
+grep "model name" /proc/cpuinfo | head -n1 >>
+datos_usuarios.txt
+grep "model name" /proc/cpuinfo | head -n1 >> datos_usuarios.txt
+git add datos_usuarios.txt
+git commit -m "feat: Añadiendo información de CPU"
+cat <<EOF >> README.md
+Alumno: <facundo>
+División: <113>
+Turno: <turno_mañana>
+EOF
+
+git add README.md datos_usuarios.txt
+git commit -m "ADD: Añadiendo Readme y datos de usuario"
+git push
+mkdir -p ~/materia1/uni{1,2,3} ~/materia2/uni{1,2,3}
+tree
+tree ~
+history -a
